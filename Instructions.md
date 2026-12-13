@@ -9,12 +9,18 @@ these are 2 different packages that might conflict with each other, so beware!
 Procedure:
 (*Assuming that all of us are on Linus/FreeBSD/UNIX-Likes*)
 [*I USE ARCH BTW*]
- cd // throws you back to the root directory , possibly your home directory //
- git clone https://github.com/TheManiacOnline/LocalRust.git // its like downloading but without needing an app //
- mkdir -p server // making a new directory called server //
- cd server // get inside the server //
- cargo init // initialise cargo to create a build structure asap //
- ls // listing everything //
+ cd 
+ // throws you back to the root directory , possibly your home directory //
+ git clone https://github.com/TheManiacOnline/LocalRust.git 
+ // its like downloading but without needing an app //
+ mkdir -p server 
+ // making a new directory called server //
+ cd server 
+ // get inside the server //
+ cargo init 
+ // initialise cargo to create a build structure asap //
+ ls 
+ // listing everything //
 <img width="612" height="234" alt="image" src="https://github.com/user-attachments/assets/3b08bd7d-3ddb-4a47-8f80-57a35482a57d" />
 
 
