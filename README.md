@@ -29,3 +29,9 @@ After:
 <img width="1727" height="1080" alt="image" src="https://github.com/user-attachments/assets/73ada735-18e1-415f-8eea-81ddf73545ce" />
 
 
+Fourth commit:
+
+Dont get me wrong but its way more difficult to write a properly stylised github-viable instruction.md than it is to write some project in Rust.
+And Im not using AI , so you can take my word on this one.
+
+
