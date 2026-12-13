@@ -16,6 +16,11 @@ Procedure:
 - cargo init // initialise cargo to create a build structure asap //
 - ls // listing everything //
 <img width="612" height="234" alt="image" src="https://github.com/user-attachments/assets/3b08bd7d-3ddb-4a47-8f80-57a35482a57d" />
-- cd //again , returns back to home//
-- mv ~/LocalRust/main.rs ~/server/src/main.rs // this copies the main file to the source of build file //
-- cargo run  // Thats it , now open your browser and check out 127.0.0.1:9089 //
+
+
+- cd
+  //again , returns back to home//
+- mv ~/LocalRust/main.rs ~/server/src/main.rs
+  // this copies the main file to the source of build file //
+- cargo run
+  // Thats it , now open your browser and check out 127.0.0.1:9089 //
