@@ -10,3 +10,22 @@ Before and After:
 <img width="205" height="75" alt="image" src="https://github.com/user-attachments/assets/69f942ab-4ef7-4d71-a73a-3d542e3fc77e" />
 
 Second commit: Removed the first use line as we might need it when we get to finally show an html on screen
+
+
+Third commit:
+removed BufReader from {BufRead, BufReader} since it both of them are inside of BufRead , how convenient.
+
+extended the loop by including the let mut l function inside of it.
+
+Finished it by giving a clean Code 200 to the client(my browser in this case.
+
+
+Before:
+
+<img width="1755" height="1080" alt="image" src="https://github.com/user-attachments/assets/27d9beff-e030-493a-b9bf-90987d45d585" />
+
+After:
+
+<img width="1727" height="1080" alt="image" src="https://github.com/user-attachments/assets/73ada735-18e1-415f-8eea-81ddf73545ce" />
+
+
