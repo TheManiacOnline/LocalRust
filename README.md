@@ -40,6 +40,7 @@ Acceptable encodings (at this point) - gzip, deflate, br, zstd.
 Keep an eye on the cargo run terminal for key details as you connect.
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/404792e7-8e4c-47b0-a34f-49ef75d84f01" />
 
+Just for the record , this is a container and not my actual machiine
 
 
 
