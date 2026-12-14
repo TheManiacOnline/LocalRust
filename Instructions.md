@@ -1,4 +1,4 @@
-Requirements:
+Pre-requisites:
 1. A PC/server (Any-End)
 2. rust/rustc(Note:
 these are 2 different packages that might conflict with each other, so beware!
