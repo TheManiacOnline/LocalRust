@@ -9,15 +9,18 @@ Verification after a quick native cargo run:- http://127.0.0.1:9089
 Before and After:
 <img width="205" height="75" alt="image" src="https://github.com/user-attachments/assets/69f942ab-4ef7-4d71-a73a-3d542e3fc77e" />
 
-Second commit: Removed the first use line as we might need it when we get to finally show an html on screen
+Second commit: Removed the first use line 
+as we might need it when we get to finally show an html on screen
 
 
 Third commit:
-removed BufReader from {BufRead, BufReader} since both of them are inside of BufRead , how convenient.
+removed BufReader from {BufRead, BufReader} 
+since both of them are inside of BufRead ,
+how convenient.
 
 extended the loop by including the let mut l function inside of it.
 
-Finished it by giving a clean Code 200 to the client(my browser in this case.
+Finished it by giving a clean Code 200 to the client(my browser in this case.)
 
 
 Before:
