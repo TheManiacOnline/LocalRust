@@ -13,7 +13,7 @@ Second commit: Removed the first use line as we might need it when we get to fin
 
 
 Third commit:
-removed BufReader from {BufRead, BufReader} since it both of them are inside of BufRead , how convenient.
+removed BufReader from {BufRead, BufReader} since both of them are inside of BufRead , how convenient.
 
 extended the loop by including the let mut l function inside of it.
 
@@ -29,9 +29,20 @@ After:
 <img width="1727" height="1080" alt="image" src="https://github.com/user-attachments/assets/73ada735-18e1-415f-8eea-81ddf73545ce" />
 
 
+
 Fourth commit:
 
 Dont get me wrong but its way more difficult to write a properly stylised github-viable instruction.md than it is to write some project in Rust.
 And Im not using AI , so you can take my word on this one.
+
+
+Acceptable encodings (at this point) - gzip, deflate, br, zstd.
+Keep an eye on the cargo run terminal for key details as you connect.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/404792e7-8e4c-47b0-a34f-49ef75d84f01" />
+
+
+
+
+
 
 
