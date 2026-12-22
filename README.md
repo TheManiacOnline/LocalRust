@@ -57,9 +57,9 @@ an index file can now be put directly on the src folder and it will work.
 
 Plus , now , you can name the header , FINALLY,
 
-Before <img width="466" height="239" alt="image" src="https://github.com/user-attachments/assets/73b9cee4-62dc-4b78-92d3-dd49567c71b2" />
-     And
-      After
+Before And
+      After<img width="466" height="239" alt="image" src="https://github.com/user-attachments/assets/73b9cee4-62dc-4b78-92d3-dd49567c71b2" />
+     
 
 
 
