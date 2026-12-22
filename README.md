@@ -46,6 +46,17 @@ Keep an eye on the cargo run terminal for key details as you connect.
 Just for the record , this is a container and not my actual machiine
 
 
+Fifth commit:
+
+Added html support , same stuff now we do Read straightup instead of Bufread.
+For Buffer I made a mutable Buf performing 0u8 4096 times.
+Why you may ask? Just to allocate 4KB of emptied spaces.
+Now I can fill it with anything i want up until 4KB.
+
+an index file can now be put directly on the src folder and it will work.
+
+Plus , now , you can name the header , FINALLY,
+
 
 
 
