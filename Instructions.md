@@ -12,9 +12,9 @@ Procedure:
 
 ### Development
 ```bash
-bun install
-bun run dev
-
+mkdir -p server
+cd server
+cargo init
 cd 
  // throws you back to the root directory , possibly your home directory //
 git clone https://github.com/TheManiacOnline/LocalRust.git 
