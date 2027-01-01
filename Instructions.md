@@ -12,10 +12,7 @@ Procedure:
 
 ### Development
 ```bash
-mkdir -p server
-cd server
-cargo init
-cd 
+cd
  // throws you back to the root directory , possibly your home directory //
 git clone https://github.com/TheManiacOnline/LocalRust.git 
  // its like downloading but without needing an app //
